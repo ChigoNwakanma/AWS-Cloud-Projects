@@ -4,7 +4,7 @@
 
 A static website hosted on Amazon S3 and served globally via CloudFront with HTTPS. This project covers core AWS concepts including object storage, content delivery, origin access control, and cache management.
 
-**Live URL:** `https://your-distribution-id.cloudfront.net`
+**Live URL:** `https://d4c0522qg10wc.cloudfront.net/`
 
 ---
 
